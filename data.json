@@ -25,7 +25,7 @@
         }
       ],
       "score": 1,
-      "lastFetched": "02 Dec 2026, 03:53 AM"
+      "lastFetched": "03 Dec 2026, 09:04 AM"
     },
     {
       "slug": "matangi-rubber",
@@ -52,7 +52,7 @@
         }
       ],
       "score": 1,
-      "lastFetched": "02 Dec 2026, 03:53 AM"
+      "lastFetched": "03 Dec 2026, 09:04 AM"
     },
     {
       "slug": "monomark-engineering-india",
@@ -79,7 +79,7 @@
         }
       ],
       "score": 1,
-      "lastFetched": "02 Dec 2026, 03:53 AM"
+      "lastFetched": "03 Dec 2026, 09:04 AM"
     },
     {
       "slug": "swara-baby-products",
@@ -106,9 +106,36 @@
         }
       ],
       "score": 1,
-      "lastFetched": "02 Dec 2026, 03:53 AM"
+      "lastFetched": "03 Dec 2026, 09:04 AM"
+    },
+    {
+      "slug": "encube-ethicals",
+      "name": "Encube Ethicals",
+      "symbol": "",
+      "sector": "Pending Entry (Mainboard IPO)",
+      "category": "Mainboard IPO",
+      "status": "Open",
+      "openDate": "03 December 2026",
+      "closeDate": "07 December 2026",
+      "issuePrice": 657.0,
+      "lotSize": 22,
+      "minAmount": 14454,
+      "issueSize": "TBA",
+      "historicalGain": "Data pending",
+      "summary": "Awaiting fundamental RHP data entry.",
+      "verdict": "Data will be updated soon",
+      "verdictCls": "verdict-caution",
+      "checks": [
+        {
+          "icon": "ℹ",
+          "cls": "check-warn",
+          "text": "Fundamental metrics pending"
+        }
+      ],
+      "score": 1,
+      "lastFetched": "03 Dec 2026, 09:04 AM"
     }
   ],
-  "lastUpdated": "02 Dec 2026, 03:53 AM",
+  "lastUpdated": "03 Dec 2026, 09:04 AM",
   "scrapeWarnings": []
 }
