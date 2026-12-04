@@ -1,60 +1,6 @@
 {
   "upcoming": [
     {
-      "slug": "monomark-engineering-india",
-      "name": "MONOMARK ENGINEERING INDIA",
-      "symbol": "",
-      "sector": "Pending Entry (Mainboard IPO)",
-      "category": "Mainboard IPO",
-      "status": "Open",
-      "openDate": "02 December 2026",
-      "closeDate": "04 December 2026",
-      "issuePrice": 65.0,
-      "lotSize": 230,
-      "minAmount": 14950,
-      "issueSize": "TBA",
-      "historicalGain": "Data pending",
-      "summary": "Awaiting fundamental RHP data entry.",
-      "verdict": "Data will be updated soon",
-      "verdictCls": "verdict-caution",
-      "checks": [
-        {
-          "icon": "ℹ",
-          "cls": "check-warn",
-          "text": "Fundamental metrics pending"
-        }
-      ],
-      "score": 1,
-      "lastFetched": "04 Dec 2026, 10:32 AM"
-    },
-    {
-      "slug": "swara-baby-products",
-      "name": "SWARA BABY PRODUCTS",
-      "symbol": "",
-      "sector": "Pending Entry (Mainboard IPO)",
-      "category": "Mainboard IPO",
-      "status": "Open",
-      "openDate": "02 December 2026",
-      "closeDate": "04 December 2026",
-      "issuePrice": 111.0,
-      "lotSize": 135,
-      "minAmount": 14985,
-      "issueSize": "TBA",
-      "historicalGain": "Data pending",
-      "summary": "Awaiting fundamental RHP data entry.",
-      "verdict": "Data will be updated soon",
-      "verdictCls": "verdict-caution",
-      "checks": [
-        {
-          "icon": "ℹ",
-          "cls": "check-warn",
-          "text": "Fundamental metrics pending"
-        }
-      ],
-      "score": 1,
-      "lastFetched": "04 Dec 2026, 10:32 AM"
-    },
-    {
       "slug": "encube-ethicals",
       "name": "Encube Ethicals",
       "symbol": "",
@@ -79,7 +25,7 @@
         }
       ],
       "score": 1,
-      "lastFetched": "04 Dec 2026, 10:32 AM"
+      "lastFetched": "04 Dec 2026, 07:29 PM"
     },
     {
       "slug": "integris-medtech",
@@ -106,7 +52,7 @@
         }
       ],
       "score": 1,
-      "lastFetched": "04 Dec 2026, 10:32 AM"
+      "lastFetched": "04 Dec 2026, 07:29 PM"
     },
     {
       "slug": "shree-balajee-tapes-and-packaging",
@@ -133,7 +79,7 @@
         }
       ],
       "score": 1,
-      "lastFetched": "04 Dec 2026, 10:32 AM"
+      "lastFetched": "04 Dec 2026, 07:29 PM"
     },
     {
       "slug": "tmc-transformers-india",
@@ -160,7 +106,7 @@
         }
       ],
       "score": 1,
-      "lastFetched": "04 Dec 2026, 10:32 AM"
+      "lastFetched": "04 Dec 2026, 07:29 PM"
     },
     {
       "slug": "travelstack-tech",
@@ -187,9 +133,9 @@
         }
       ],
       "score": 1,
-      "lastFetched": "04 Dec 2026, 10:32 AM"
+      "lastFetched": "04 Dec 2026, 07:29 PM"
     }
   ],
-  "lastUpdated": "04 Dec 2026, 10:32 AM",
+  "lastUpdated": "04 Dec 2026, 07:29 PM",
   "scrapeWarnings": []
 }
