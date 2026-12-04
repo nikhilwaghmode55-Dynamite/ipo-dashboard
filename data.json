@@ -1,60 +1,6 @@
 {
   "upcoming": [
     {
-      "slug": "a-j-packaging",
-      "name": "A J Packaging",
-      "symbol": "",
-      "sector": "Pending Entry (Mainboard IPO)",
-      "category": "Mainboard IPO",
-      "status": "Open",
-      "openDate": "01 December 2026",
-      "closeDate": "03 December 2026",
-      "issuePrice": 180.0,
-      "lotSize": 83,
-      "minAmount": 14940,
-      "issueSize": "TBA",
-      "historicalGain": "Data pending",
-      "summary": "Awaiting fundamental RHP data entry.",
-      "verdict": "Data will be updated soon",
-      "verdictCls": "verdict-caution",
-      "checks": [
-        {
-          "icon": "ℹ",
-          "cls": "check-warn",
-          "text": "Fundamental metrics pending"
-        }
-      ],
-      "score": 1,
-      "lastFetched": "03 Dec 2026, 09:04 AM"
-    },
-    {
-      "slug": "matangi-rubber",
-      "name": "Matangi Rubber",
-      "symbol": "",
-      "sector": "Pending Entry (Mainboard IPO)",
-      "category": "Mainboard IPO",
-      "status": "Open",
-      "openDate": "01 December 2026",
-      "closeDate": "03 December 2026",
-      "issuePrice": 172.0,
-      "lotSize": 87,
-      "minAmount": 14964,
-      "issueSize": "TBA",
-      "historicalGain": "Data pending",
-      "summary": "Awaiting fundamental RHP data entry.",
-      "verdict": "Data will be updated soon",
-      "verdictCls": "verdict-caution",
-      "checks": [
-        {
-          "icon": "ℹ",
-          "cls": "check-warn",
-          "text": "Fundamental metrics pending"
-        }
-      ],
-      "score": 1,
-      "lastFetched": "03 Dec 2026, 09:04 AM"
-    },
-    {
       "slug": "monomark-engineering-india",
       "name": "MONOMARK ENGINEERING INDIA",
       "symbol": "",
@@ -79,7 +25,7 @@
         }
       ],
       "score": 1,
-      "lastFetched": "03 Dec 2026, 09:04 AM"
+      "lastFetched": "04 Dec 2026, 10:32 AM"
     },
     {
       "slug": "swara-baby-products",
@@ -106,7 +52,7 @@
         }
       ],
       "score": 1,
-      "lastFetched": "03 Dec 2026, 09:04 AM"
+      "lastFetched": "04 Dec 2026, 10:32 AM"
     },
     {
       "slug": "encube-ethicals",
@@ -133,9 +79,117 @@
         }
       ],
       "score": 1,
-      "lastFetched": "03 Dec 2026, 09:04 AM"
+      "lastFetched": "04 Dec 2026, 10:32 AM"
+    },
+    {
+      "slug": "integris-medtech",
+      "name": "Integris Medtech",
+      "symbol": "",
+      "sector": "Pending Entry (Mainboard IPO)",
+      "category": "Mainboard IPO",
+      "status": "Open",
+      "openDate": "04 December 2026",
+      "closeDate": "08 December 2026",
+      "issuePrice": 473.0,
+      "lotSize": 31,
+      "minAmount": 14663,
+      "issueSize": "TBA",
+      "historicalGain": "Data pending",
+      "summary": "Awaiting fundamental RHP data entry.",
+      "verdict": "Data will be updated soon",
+      "verdictCls": "verdict-caution",
+      "checks": [
+        {
+          "icon": "ℹ",
+          "cls": "check-warn",
+          "text": "Fundamental metrics pending"
+        }
+      ],
+      "score": 1,
+      "lastFetched": "04 Dec 2026, 10:32 AM"
+    },
+    {
+      "slug": "shree-balajee-tapes-and-packaging",
+      "name": "Shree Balajee Tapes and Packaging",
+      "symbol": "",
+      "sector": "Pending Entry (Mainboard IPO)",
+      "category": "Mainboard IPO",
+      "status": "Open",
+      "openDate": "04 December 2026",
+      "closeDate": "08 December 2026",
+      "issuePrice": 114.0,
+      "lotSize": 131,
+      "minAmount": 14934,
+      "issueSize": "TBA",
+      "historicalGain": "Data pending",
+      "summary": "Awaiting fundamental RHP data entry.",
+      "verdict": "Data will be updated soon",
+      "verdictCls": "verdict-caution",
+      "checks": [
+        {
+          "icon": "ℹ",
+          "cls": "check-warn",
+          "text": "Fundamental metrics pending"
+        }
+      ],
+      "score": 1,
+      "lastFetched": "04 Dec 2026, 10:32 AM"
+    },
+    {
+      "slug": "tmc-transformers-india",
+      "name": "TMC Transformers India",
+      "symbol": "",
+      "sector": "Pending Entry (Mainboard IPO)",
+      "category": "Mainboard IPO",
+      "status": "Open",
+      "openDate": "04 December 2026",
+      "closeDate": "08 December 2026",
+      "issuePrice": 642.0,
+      "lotSize": 23,
+      "minAmount": 14766,
+      "issueSize": "TBA",
+      "historicalGain": "Data pending",
+      "summary": "Awaiting fundamental RHP data entry.",
+      "verdict": "Data will be updated soon",
+      "verdictCls": "verdict-caution",
+      "checks": [
+        {
+          "icon": "ℹ",
+          "cls": "check-warn",
+          "text": "Fundamental metrics pending"
+        }
+      ],
+      "score": 1,
+      "lastFetched": "04 Dec 2026, 10:32 AM"
+    },
+    {
+      "slug": "travelstack-tech",
+      "name": "Travelstack Tech",
+      "symbol": "",
+      "sector": "Pending Entry (Mainboard IPO)",
+      "category": "Mainboard IPO",
+      "status": "Open",
+      "openDate": "04 December 2026",
+      "closeDate": "08 December 2026",
+      "issuePrice": 175.0,
+      "lotSize": 85,
+      "minAmount": 14875,
+      "issueSize": "TBA",
+      "historicalGain": "Data pending",
+      "summary": "Awaiting fundamental RHP data entry.",
+      "verdict": "Data will be updated soon",
+      "verdictCls": "verdict-caution",
+      "checks": [
+        {
+          "icon": "ℹ",
+          "cls": "check-warn",
+          "text": "Fundamental metrics pending"
+        }
+      ],
+      "score": 1,
+      "lastFetched": "04 Dec 2026, 10:32 AM"
     }
   ],
-  "lastUpdated": "03 Dec 2026, 09:04 AM",
+  "lastUpdated": "04 Dec 2026, 10:32 AM",
   "scrapeWarnings": []
 }
