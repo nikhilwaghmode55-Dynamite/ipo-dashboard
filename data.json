@@ -1,33 +1,6 @@
 {
   "upcoming": [
     {
-      "slug": "encube-ethicals",
-      "name": "Encube Ethicals",
-      "symbol": "",
-      "sector": "Pending Entry (Mainboard IPO)",
-      "category": "Mainboard IPO",
-      "status": "Open",
-      "openDate": "03 December 2026",
-      "closeDate": "07 December 2026",
-      "issuePrice": 657.0,
-      "lotSize": 22,
-      "minAmount": 14454,
-      "issueSize": "TBA",
-      "historicalGain": "Data pending",
-      "summary": "Awaiting fundamental RHP data entry.",
-      "verdict": "Data will be updated soon",
-      "verdictCls": "verdict-caution",
-      "checks": [
-        {
-          "icon": "ℹ",
-          "cls": "check-warn",
-          "text": "Fundamental metrics pending"
-        }
-      ],
-      "score": 1,
-      "lastFetched": "04 Dec 2026, 07:29 PM"
-    },
-    {
       "slug": "integris-medtech",
       "name": "Integris Medtech",
       "symbol": "",
@@ -52,7 +25,7 @@
         }
       ],
       "score": 1,
-      "lastFetched": "04 Dec 2026, 07:29 PM"
+      "lastFetched": "07 Dec 2026, 08:24 PM"
     },
     {
       "slug": "shree-balajee-tapes-and-packaging",
@@ -64,8 +37,8 @@
       "openDate": "04 December 2026",
       "closeDate": "08 December 2026",
       "issuePrice": 114.0,
-      "lotSize": 131,
-      "minAmount": 14934,
+      "lotSize": 1200,
+      "minAmount": 136800,
       "issueSize": "TBA",
       "historicalGain": "Data pending",
       "summary": "Awaiting fundamental RHP data entry.",
@@ -79,7 +52,7 @@
         }
       ],
       "score": 1,
-      "lastFetched": "04 Dec 2026, 07:29 PM"
+      "lastFetched": "07 Dec 2026, 08:24 PM"
     },
     {
       "slug": "tmc-transformers-india",
@@ -106,7 +79,7 @@
         }
       ],
       "score": 1,
-      "lastFetched": "04 Dec 2026, 07:29 PM"
+      "lastFetched": "07 Dec 2026, 08:24 PM"
     },
     {
       "slug": "travelstack-tech",
@@ -133,9 +106,117 @@
         }
       ],
       "score": 1,
-      "lastFetched": "04 Dec 2026, 07:29 PM"
+      "lastFetched": "07 Dec 2026, 08:24 PM"
+    },
+    {
+      "slug": "cloud-interiors",
+      "name": "Cloud Interiors",
+      "symbol": "",
+      "sector": "Pending Entry (Mainboard IPO)",
+      "category": "Mainboard IPO",
+      "status": "Open",
+      "openDate": "07 December 2026",
+      "closeDate": "09 December 2026",
+      "issuePrice": 66.0,
+      "lotSize": 2000,
+      "minAmount": 132000,
+      "issueSize": "TBA",
+      "historicalGain": "Data pending",
+      "summary": "Awaiting fundamental RHP data entry.",
+      "verdict": "Data will be updated soon",
+      "verdictCls": "verdict-caution",
+      "checks": [
+        {
+          "icon": "ℹ",
+          "cls": "check-warn",
+          "text": "Fundamental metrics pending"
+        }
+      ],
+      "score": 1,
+      "lastFetched": "07 Dec 2026, 08:24 PM"
+    },
+    {
+      "slug": "gujarat-victory-forgings",
+      "name": "Gujarat Victory Forgings",
+      "symbol": "",
+      "sector": "Pending Entry (Mainboard IPO)",
+      "category": "Mainboard IPO",
+      "status": "Open",
+      "openDate": "07 December 2026",
+      "closeDate": "09 December 2026",
+      "issuePrice": 152.0,
+      "lotSize": 98,
+      "minAmount": 14896,
+      "issueSize": "TBA",
+      "historicalGain": "Data pending",
+      "summary": "Awaiting fundamental RHP data entry.",
+      "verdict": "Data will be updated soon",
+      "verdictCls": "verdict-caution",
+      "checks": [
+        {
+          "icon": "ℹ",
+          "cls": "check-warn",
+          "text": "Fundamental metrics pending"
+        }
+      ],
+      "score": 1,
+      "lastFetched": "07 Dec 2026, 08:24 PM"
+    },
+    {
+      "slug": "shreyas-fabtech",
+      "name": "Shreyas Fabtech",
+      "symbol": "",
+      "sector": "Pending Entry (Mainboard IPO)",
+      "category": "Mainboard IPO",
+      "status": "Open",
+      "openDate": "07 December 2026",
+      "closeDate": "09 December 2026",
+      "issuePrice": 70.0,
+      "lotSize": 2000,
+      "minAmount": 140000,
+      "issueSize": "TBA",
+      "historicalGain": "Data pending",
+      "summary": "Awaiting fundamental RHP data entry.",
+      "verdict": "Data will be updated soon",
+      "verdictCls": "verdict-caution",
+      "checks": [
+        {
+          "icon": "ℹ",
+          "cls": "check-warn",
+          "text": "Fundamental metrics pending"
+        }
+      ],
+      "score": 1,
+      "lastFetched": "07 Dec 2026, 08:24 PM"
+    },
+    {
+      "slug": "yogiraj-powertech",
+      "name": "Yogiraj Powertech",
+      "symbol": "",
+      "sector": "Pending Entry (Mainboard IPO)",
+      "category": "Mainboard IPO",
+      "status": "Open",
+      "openDate": "07 December 2026",
+      "closeDate": "09 December 2026",
+      "issuePrice": 81.0,
+      "lotSize": 1600,
+      "minAmount": 129600,
+      "issueSize": "TBA",
+      "historicalGain": "Data pending",
+      "summary": "Awaiting fundamental RHP data entry.",
+      "verdict": "Data will be updated soon",
+      "verdictCls": "verdict-caution",
+      "checks": [
+        {
+          "icon": "ℹ",
+          "cls": "check-warn",
+          "text": "Fundamental metrics pending"
+        }
+      ],
+      "score": 1,
+      "lastFetched": "07 Dec 2026, 08:24 PM"
     }
   ],
-  "lastUpdated": "04 Dec 2026, 07:29 PM",
+  "lastUpdated": "07 Dec 2026, 08:24 PM",
   "scrapeWarnings": []
 }
