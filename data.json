@@ -1,87 +1,6 @@
 {
   "upcoming": [
     {
-      "slug": "mehta-hitech-industries",
-      "name": "Mehta Hitech Industries",
-      "symbol": "",
-      "sector": "Pending Entry (Mainboard IPO)",
-      "category": "Mainboard IPO",
-      "status": "Open",
-      "openDate": "08 December 2026",
-      "closeDate": "10 December 2026",
-      "issuePrice": 240.0,
-      "lotSize": 60,
-      "minAmount": 14400,
-      "issueSize": "TBA",
-      "historicalGain": "Data pending",
-      "summary": "Awaiting fundamental RHP data entry.",
-      "verdict": "Data will be updated soon",
-      "verdictCls": "verdict-caution",
-      "checks": [
-        {
-          "icon": "ℹ",
-          "cls": "check-warn",
-          "text": "Fundamental metrics pending"
-        }
-      ],
-      "score": 1,
-      "lastFetched": "09 Dec 2026, 11:14 PM"
-    },
-    {
-      "slug": "milestone-gears",
-      "name": "Milestone Gears",
-      "symbol": "",
-      "sector": "Pending Entry (Mainboard IPO)",
-      "category": "Mainboard IPO",
-      "status": "Open",
-      "openDate": "08 December 2026",
-      "closeDate": "10 December 2026",
-      "issuePrice": 222.0,
-      "lotSize": 67,
-      "minAmount": 14874,
-      "issueSize": "TBA",
-      "historicalGain": "Data pending",
-      "summary": "Awaiting fundamental RHP data entry.",
-      "verdict": "Data will be updated soon",
-      "verdictCls": "verdict-caution",
-      "checks": [
-        {
-          "icon": "ℹ",
-          "cls": "check-warn",
-          "text": "Fundamental metrics pending"
-        }
-      ],
-      "score": 1,
-      "lastFetched": "09 Dec 2026, 11:14 PM"
-    },
-    {
-      "slug": "mother-agri-food",
-      "name": "Mother Agri Food",
-      "symbol": "",
-      "sector": "Pending Entry (Mainboard IPO)",
-      "category": "Mainboard IPO",
-      "status": "Open",
-      "openDate": "08 December 2026",
-      "closeDate": "10 December 2026",
-      "issuePrice": 42.0,
-      "lotSize": 3000,
-      "minAmount": 126000,
-      "issueSize": "TBA",
-      "historicalGain": "Data pending",
-      "summary": "Awaiting fundamental RHP data entry.",
-      "verdict": "Data will be updated soon",
-      "verdictCls": "verdict-caution",
-      "checks": [
-        {
-          "icon": "ℹ",
-          "cls": "check-warn",
-          "text": "Fundamental metrics pending"
-        }
-      ],
-      "score": 1,
-      "lastFetched": "09 Dec 2026, 11:14 PM"
-    },
-    {
       "slug": "aditya-creative-ornaments",
       "name": "Aditya Creative Ornaments",
       "symbol": "",
@@ -106,7 +25,7 @@
         }
       ],
       "score": 1,
-      "lastFetched": "09 Dec 2026, 11:14 PM"
+      "lastFetched": "11 Dec 2026, 12:53 AM"
     },
     {
       "slug": "incred-holdings",
@@ -133,7 +52,7 @@
         }
       ],
       "score": 1,
-      "lastFetched": "09 Dec 2026, 11:14 PM"
+      "lastFetched": "11 Dec 2026, 12:53 AM"
     },
     {
       "slug": "sobo-films-holdings",
@@ -160,7 +79,7 @@
         }
       ],
       "score": 1,
-      "lastFetched": "09 Dec 2026, 11:14 PM"
+      "lastFetched": "11 Dec 2026, 12:53 AM"
     },
     {
       "slug": "veritas-finance",
@@ -187,9 +106,144 @@
         }
       ],
       "score": 1,
-      "lastFetched": "09 Dec 2026, 11:14 PM"
+      "lastFetched": "11 Dec 2026, 12:53 AM"
+    },
+    {
+      "slug": "lalbaba-engineering",
+      "name": "Lalbaba Engineering",
+      "symbol": "",
+      "sector": "Pending Entry (Mainboard IPO)",
+      "category": "Mainboard IPO",
+      "status": "Open",
+      "openDate": "10 December 2026",
+      "closeDate": "14 December 2026",
+      "issuePrice": 422.0,
+      "lotSize": 35,
+      "minAmount": 14770,
+      "issueSize": "TBA",
+      "historicalGain": "Data pending",
+      "summary": "Awaiting fundamental RHP data entry.",
+      "verdict": "Data will be updated soon",
+      "verdictCls": "verdict-caution",
+      "checks": [
+        {
+          "icon": "ℹ",
+          "cls": "check-warn",
+          "text": "Fundamental metrics pending"
+        }
+      ],
+      "score": 1,
+      "lastFetched": "11 Dec 2026, 12:53 AM"
+    },
+    {
+      "slug": "social-worth-technologies",
+      "name": "Social Worth Technologies",
+      "symbol": "",
+      "sector": "Pending Entry (Mainboard IPO)",
+      "category": "Mainboard IPO",
+      "status": "Open",
+      "openDate": "10 December 2026",
+      "closeDate": "14 December 2026",
+      "issuePrice": 179.0,
+      "lotSize": 83,
+      "minAmount": 14857,
+      "issueSize": "TBA",
+      "historicalGain": "Data pending",
+      "summary": "Awaiting fundamental RHP data entry.",
+      "verdict": "Data will be updated soon",
+      "verdictCls": "verdict-caution",
+      "checks": [
+        {
+          "icon": "ℹ",
+          "cls": "check-warn",
+          "text": "Fundamental metrics pending"
+        }
+      ],
+      "score": 1,
+      "lastFetched": "11 Dec 2026, 12:53 AM"
+    },
+    {
+      "slug": "atomberg-technologies",
+      "name": "ATOMBERG TECHNOLOGIES",
+      "symbol": "",
+      "sector": "Pending Entry (Mainboard IPO)",
+      "category": "Mainboard IPO",
+      "status": "Open",
+      "openDate": "11 December 2026",
+      "closeDate": "15 December 2026",
+      "issuePrice": 127.0,
+      "lotSize": 118,
+      "minAmount": 14986,
+      "issueSize": "TBA",
+      "historicalGain": "Data pending",
+      "summary": "Awaiting fundamental RHP data entry.",
+      "verdict": "Data will be updated soon",
+      "verdictCls": "verdict-caution",
+      "checks": [
+        {
+          "icon": "ℹ",
+          "cls": "check-warn",
+          "text": "Fundamental metrics pending"
+        }
+      ],
+      "score": 1,
+      "lastFetched": "11 Dec 2026, 12:53 AM"
+    },
+    {
+      "slug": "govindah-nutrition",
+      "name": "Govindah Nutrition",
+      "symbol": "",
+      "sector": "Pending Entry (Mainboard IPO)",
+      "category": "Mainboard IPO",
+      "status": "Open",
+      "openDate": "11 December 2026",
+      "closeDate": "15 December 2026",
+      "issuePrice": 178.0,
+      "lotSize": 800,
+      "minAmount": 142400,
+      "issueSize": "TBA",
+      "historicalGain": "Data pending",
+      "summary": "Awaiting fundamental RHP data entry.",
+      "verdict": "Data will be updated soon",
+      "verdictCls": "verdict-caution",
+      "checks": [
+        {
+          "icon": "ℹ",
+          "cls": "check-warn",
+          "text": "Fundamental metrics pending"
+        }
+      ],
+      "score": 1,
+      "lastFetched": "11 Dec 2026, 12:53 AM"
+    },
+    {
+      "slug": "oravel-stays",
+      "name": "Oravel Stays",
+      "symbol": "",
+      "sector": "Pending Entry (Mainboard IPO)",
+      "category": "Mainboard IPO",
+      "status": "Open",
+      "openDate": "11 December 2026",
+      "closeDate": "15 December 2026",
+      "issuePrice": 13.0,
+      "lotSize": 1153,
+      "minAmount": 14989,
+      "issueSize": "TBA",
+      "historicalGain": "Data pending",
+      "summary": "Awaiting fundamental RHP data entry.",
+      "verdict": "Data will be updated soon",
+      "verdictCls": "verdict-caution",
+      "checks": [
+        {
+          "icon": "ℹ",
+          "cls": "check-warn",
+          "text": "Fundamental metrics pending"
+        }
+      ],
+      "score": 1,
+      "lastFetched": "11 Dec 2026, 12:53 AM"
     }
   ],
-  "lastUpdated": "09 Dec 2026, 11:14 PM",
+  "lastUpdated": "11 Dec 2026, 12:53 AM",
   "scrapeWarnings": []
 }
