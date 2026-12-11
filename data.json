@@ -1,114 +1,6 @@
 {
   "upcoming": [
     {
-      "slug": "aditya-creative-ornaments",
-      "name": "Aditya Creative Ornaments",
-      "symbol": "",
-      "sector": "Pending Entry (Mainboard IPO)",
-      "category": "Mainboard IPO",
-      "status": "Open",
-      "openDate": "09 December 2026",
-      "closeDate": "11 December 2026",
-      "issuePrice": 106.0,
-      "lotSize": 1200,
-      "minAmount": 127200,
-      "issueSize": "TBA",
-      "historicalGain": "Data pending",
-      "summary": "Awaiting fundamental RHP data entry.",
-      "verdict": "Data will be updated soon",
-      "verdictCls": "verdict-caution",
-      "checks": [
-        {
-          "icon": "ℹ",
-          "cls": "check-warn",
-          "text": "Fundamental metrics pending"
-        }
-      ],
-      "score": 1,
-      "lastFetched": "11 Dec 2026, 12:53 AM"
-    },
-    {
-      "slug": "incred-holdings",
-      "name": "Incred Holdings",
-      "symbol": "",
-      "sector": "Pending Entry (Mainboard IPO)",
-      "category": "Mainboard IPO",
-      "status": "Open",
-      "openDate": "09 December 2026",
-      "closeDate": "11 December 2026",
-      "issuePrice": 130.0,
-      "lotSize": 115,
-      "minAmount": 14950,
-      "issueSize": "TBA",
-      "historicalGain": "Data pending",
-      "summary": "Awaiting fundamental RHP data entry.",
-      "verdict": "Data will be updated soon",
-      "verdictCls": "verdict-caution",
-      "checks": [
-        {
-          "icon": "ℹ",
-          "cls": "check-warn",
-          "text": "Fundamental metrics pending"
-        }
-      ],
-      "score": 1,
-      "lastFetched": "11 Dec 2026, 12:53 AM"
-    },
-    {
-      "slug": "sobo-films-holdings",
-      "name": "Sobo Films Holdings",
-      "symbol": "",
-      "sector": "Pending Entry (Mainboard IPO)",
-      "category": "Mainboard IPO",
-      "status": "Open",
-      "openDate": "09 December 2026",
-      "closeDate": "11 December 2026",
-      "issuePrice": 81.0,
-      "lotSize": 1600,
-      "minAmount": 129600,
-      "issueSize": "TBA",
-      "historicalGain": "Data pending",
-      "summary": "Awaiting fundamental RHP data entry.",
-      "verdict": "Data will be updated soon",
-      "verdictCls": "verdict-caution",
-      "checks": [
-        {
-          "icon": "ℹ",
-          "cls": "check-warn",
-          "text": "Fundamental metrics pending"
-        }
-      ],
-      "score": 1,
-      "lastFetched": "11 Dec 2026, 12:53 AM"
-    },
-    {
-      "slug": "veritas-finance",
-      "name": "Veritas Finance",
-      "symbol": "",
-      "sector": "Pending Entry (Mainboard IPO)",
-      "category": "Mainboard IPO",
-      "status": "Open",
-      "openDate": "09 December 2026",
-      "closeDate": "11 December 2026",
-      "issuePrice": 351.0,
-      "lotSize": 42,
-      "minAmount": 14742,
-      "issueSize": "TBA",
-      "historicalGain": "Data pending",
-      "summary": "Awaiting fundamental RHP data entry.",
-      "verdict": "Data will be updated soon",
-      "verdictCls": "verdict-caution",
-      "checks": [
-        {
-          "icon": "ℹ",
-          "cls": "check-warn",
-          "text": "Fundamental metrics pending"
-        }
-      ],
-      "score": 1,
-      "lastFetched": "11 Dec 2026, 12:53 AM"
-    },
-    {
       "slug": "lalbaba-engineering",
       "name": "Lalbaba Engineering",
       "symbol": "",
@@ -133,7 +25,7 @@
         }
       ],
       "score": 1,
-      "lastFetched": "11 Dec 2026, 12:53 AM"
+      "lastFetched": "12 Dec 2026, 02:06 AM"
     },
     {
       "slug": "social-worth-technologies",
@@ -160,7 +52,7 @@
         }
       ],
       "score": 1,
-      "lastFetched": "11 Dec 2026, 12:53 AM"
+      "lastFetched": "12 Dec 2026, 02:06 AM"
     },
     {
       "slug": "atomberg-technologies",
@@ -187,7 +79,7 @@
         }
       ],
       "score": 1,
-      "lastFetched": "11 Dec 2026, 12:53 AM"
+      "lastFetched": "12 Dec 2026, 02:06 AM"
     },
     {
       "slug": "govindah-nutrition",
@@ -214,7 +106,7 @@
         }
       ],
       "score": 1,
-      "lastFetched": "11 Dec 2026, 12:53 AM"
+      "lastFetched": "12 Dec 2026, 02:06 AM"
     },
     {
       "slug": "oravel-stays",
@@ -241,9 +133,9 @@
         }
       ],
       "score": 1,
-      "lastFetched": "11 Dec 2026, 12:53 AM"
+      "lastFetched": "12 Dec 2026, 02:06 AM"
     }
   ],
-  "lastUpdated": "11 Dec 2026, 12:53 AM",
+  "lastUpdated": "12 Dec 2026, 02:06 AM",
   "scrapeWarnings": []
 }
