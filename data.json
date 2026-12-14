@@ -1,60 +1,6 @@
 {
   "upcoming": [
     {
-      "slug": "lalbaba-engineering",
-      "name": "Lalbaba Engineering",
-      "symbol": "",
-      "sector": "Pending Entry (Mainboard IPO)",
-      "category": "Mainboard IPO",
-      "status": "Open",
-      "openDate": "10 December 2026",
-      "closeDate": "14 December 2026",
-      "issuePrice": 422.0,
-      "lotSize": 35,
-      "minAmount": 14770,
-      "issueSize": "TBA",
-      "historicalGain": "Data pending",
-      "summary": "Awaiting fundamental RHP data entry.",
-      "verdict": "Data will be updated soon",
-      "verdictCls": "verdict-caution",
-      "checks": [
-        {
-          "icon": "ℹ",
-          "cls": "check-warn",
-          "text": "Fundamental metrics pending"
-        }
-      ],
-      "score": 1,
-      "lastFetched": "12 Dec 2026, 02:06 AM"
-    },
-    {
-      "slug": "social-worth-technologies",
-      "name": "Social Worth Technologies",
-      "symbol": "",
-      "sector": "Pending Entry (Mainboard IPO)",
-      "category": "Mainboard IPO",
-      "status": "Open",
-      "openDate": "10 December 2026",
-      "closeDate": "14 December 2026",
-      "issuePrice": 179.0,
-      "lotSize": 83,
-      "minAmount": 14857,
-      "issueSize": "TBA",
-      "historicalGain": "Data pending",
-      "summary": "Awaiting fundamental RHP data entry.",
-      "verdict": "Data will be updated soon",
-      "verdictCls": "verdict-caution",
-      "checks": [
-        {
-          "icon": "ℹ",
-          "cls": "check-warn",
-          "text": "Fundamental metrics pending"
-        }
-      ],
-      "score": 1,
-      "lastFetched": "12 Dec 2026, 02:06 AM"
-    },
-    {
       "slug": "atomberg-technologies",
       "name": "ATOMBERG TECHNOLOGIES",
       "symbol": "",
@@ -79,7 +25,7 @@
         }
       ],
       "score": 1,
-      "lastFetched": "12 Dec 2026, 02:06 AM"
+      "lastFetched": "15 Dec 2026, 02:04 AM"
     },
     {
       "slug": "govindah-nutrition",
@@ -106,7 +52,7 @@
         }
       ],
       "score": 1,
-      "lastFetched": "12 Dec 2026, 02:06 AM"
+      "lastFetched": "15 Dec 2026, 02:04 AM"
     },
     {
       "slug": "oravel-stays",
@@ -133,9 +79,117 @@
         }
       ],
       "score": 1,
-      "lastFetched": "12 Dec 2026, 02:06 AM"
+      "lastFetched": "15 Dec 2026, 02:04 AM"
+    },
+    {
+      "slug": "alps-digital-devices",
+      "name": "Alps Digital Devices",
+      "symbol": "",
+      "sector": "Pending Entry (Mainboard IPO)",
+      "category": "Mainboard IPO",
+      "status": "Open",
+      "openDate": "15 December 2026",
+      "closeDate": "17 December 2026",
+      "issuePrice": 118.0,
+      "lotSize": 1200,
+      "minAmount": 141600,
+      "issueSize": "TBA",
+      "historicalGain": "Data pending",
+      "summary": "Awaiting fundamental RHP data entry.",
+      "verdict": "Data will be updated soon",
+      "verdictCls": "verdict-caution",
+      "checks": [
+        {
+          "icon": "ℹ",
+          "cls": "check-warn",
+          "text": "Fundamental metrics pending"
+        }
+      ],
+      "score": 1,
+      "lastFetched": "15 Dec 2026, 02:04 AM"
+    },
+    {
+      "slug": "dasra-healthcare",
+      "name": "Dasra Healthcare",
+      "symbol": "",
+      "sector": "Pending Entry (Mainboard IPO)",
+      "category": "Mainboard IPO",
+      "status": "Open",
+      "openDate": "15 December 2026",
+      "closeDate": "17 December 2026",
+      "issuePrice": 194.0,
+      "lotSize": 600,
+      "minAmount": 116400,
+      "issueSize": "TBA",
+      "historicalGain": "Data pending",
+      "summary": "Awaiting fundamental RHP data entry.",
+      "verdict": "Data will be updated soon",
+      "verdictCls": "verdict-caution",
+      "checks": [
+        {
+          "icon": "ℹ",
+          "cls": "check-warn",
+          "text": "Fundamental metrics pending"
+        }
+      ],
+      "score": 1,
+      "lastFetched": "15 Dec 2026, 02:04 AM"
+    },
+    {
+      "slug": "meta-tech-ventures",
+      "name": "Meta Tech Ventures",
+      "symbol": "",
+      "sector": "Pending Entry (Mainboard IPO)",
+      "category": "Mainboard IPO",
+      "status": "Open",
+      "openDate": "15 December 2026",
+      "closeDate": "17 December 2026",
+      "issuePrice": 77.0,
+      "lotSize": 1600,
+      "minAmount": 123200,
+      "issueSize": "TBA",
+      "historicalGain": "Data pending",
+      "summary": "Awaiting fundamental RHP data entry.",
+      "verdict": "Data will be updated soon",
+      "verdictCls": "verdict-caution",
+      "checks": [
+        {
+          "icon": "ℹ",
+          "cls": "check-warn",
+          "text": "Fundamental metrics pending"
+        }
+      ],
+      "score": 1,
+      "lastFetched": "15 Dec 2026, 02:04 AM"
+    },
+    {
+      "slug": "paptech-corp",
+      "name": "Paptech Corp",
+      "symbol": "",
+      "sector": "Pending Entry (Mainboard IPO)",
+      "category": "Mainboard IPO",
+      "status": "Open",
+      "openDate": "15 December 2026",
+      "closeDate": "17 December 2026",
+      "issuePrice": 100.0,
+      "lotSize": 1200,
+      "minAmount": 120000,
+      "issueSize": "TBA",
+      "historicalGain": "Data pending",
+      "summary": "Awaiting fundamental RHP data entry.",
+      "verdict": "Data will be updated soon",
+      "verdictCls": "verdict-caution",
+      "checks": [
+        {
+          "icon": "ℹ",
+          "cls": "check-warn",
+          "text": "Fundamental metrics pending"
+        }
+      ],
+      "score": 1,
+      "lastFetched": "15 Dec 2026, 02:04 AM"
     }
   ],
-  "lastUpdated": "12 Dec 2026, 02:06 AM",
+  "lastUpdated": "15 Dec 2026, 02:04 AM",
   "scrapeWarnings": []
 }
