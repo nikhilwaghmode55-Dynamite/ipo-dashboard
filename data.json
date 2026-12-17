@@ -1,114 +1,6 @@
 {
   "upcoming": [
     {
-      "slug": "alps-digital-devices",
-      "name": "Alps Digital Devices",
-      "symbol": "",
-      "sector": "Pending Entry (Mainboard IPO)",
-      "category": "Mainboard IPO",
-      "status": "Open",
-      "openDate": "15 December 2026",
-      "closeDate": "17 December 2026",
-      "issuePrice": 118.0,
-      "lotSize": 1200,
-      "minAmount": 141600,
-      "issueSize": "TBA",
-      "historicalGain": "Data pending",
-      "summary": "Awaiting fundamental RHP data entry.",
-      "verdict": "Data will be updated soon",
-      "verdictCls": "verdict-caution",
-      "checks": [
-        {
-          "icon": "ℹ",
-          "cls": "check-warn",
-          "text": "Fundamental metrics pending"
-        }
-      ],
-      "score": 1,
-      "lastFetched": "17 Dec 2026, 04:21 PM"
-    },
-    {
-      "slug": "dasra-healthcare",
-      "name": "Dasra Healthcare",
-      "symbol": "",
-      "sector": "Pending Entry (Mainboard IPO)",
-      "category": "Mainboard IPO",
-      "status": "Open",
-      "openDate": "15 December 2026",
-      "closeDate": "17 December 2026",
-      "issuePrice": 194.0,
-      "lotSize": 600,
-      "minAmount": 116400,
-      "issueSize": "TBA",
-      "historicalGain": "Data pending",
-      "summary": "Awaiting fundamental RHP data entry.",
-      "verdict": "Data will be updated soon",
-      "verdictCls": "verdict-caution",
-      "checks": [
-        {
-          "icon": "ℹ",
-          "cls": "check-warn",
-          "text": "Fundamental metrics pending"
-        }
-      ],
-      "score": 1,
-      "lastFetched": "17 Dec 2026, 04:21 PM"
-    },
-    {
-      "slug": "meta-tech-ventures",
-      "name": "Meta Tech Ventures",
-      "symbol": "",
-      "sector": "Pending Entry (Mainboard IPO)",
-      "category": "Mainboard IPO",
-      "status": "Open",
-      "openDate": "15 December 2026",
-      "closeDate": "17 December 2026",
-      "issuePrice": 77.0,
-      "lotSize": 1600,
-      "minAmount": 123200,
-      "issueSize": "TBA",
-      "historicalGain": "Data pending",
-      "summary": "Awaiting fundamental RHP data entry.",
-      "verdict": "Data will be updated soon",
-      "verdictCls": "verdict-caution",
-      "checks": [
-        {
-          "icon": "ℹ",
-          "cls": "check-warn",
-          "text": "Fundamental metrics pending"
-        }
-      ],
-      "score": 1,
-      "lastFetched": "17 Dec 2026, 04:21 PM"
-    },
-    {
-      "slug": "paptech-corp",
-      "name": "Paptech Corp",
-      "symbol": "",
-      "sector": "Pending Entry (Mainboard IPO)",
-      "category": "Mainboard IPO",
-      "status": "Open",
-      "openDate": "15 December 2026",
-      "closeDate": "17 December 2026",
-      "issuePrice": 100.0,
-      "lotSize": 1200,
-      "minAmount": 120000,
-      "issueSize": "TBA",
-      "historicalGain": "Data pending",
-      "summary": "Awaiting fundamental RHP data entry.",
-      "verdict": "Data will be updated soon",
-      "verdictCls": "verdict-caution",
-      "checks": [
-        {
-          "icon": "ℹ",
-          "cls": "check-warn",
-          "text": "Fundamental metrics pending"
-        }
-      ],
-      "score": 1,
-      "lastFetched": "17 Dec 2026, 04:21 PM"
-    },
-    {
       "slug": "sillverton-industries",
       "name": "Sillverton Industries",
       "symbol": "",
@@ -133,7 +25,7 @@
         }
       ],
       "score": 1,
-      "lastFetched": "17 Dec 2026, 04:21 PM"
+      "lastFetched": "17 Dec 2026, 10:38 PM"
     },
     {
       "slug": "svatantra-microfin",
@@ -160,7 +52,7 @@
         }
       ],
       "score": 1,
-      "lastFetched": "17 Dec 2026, 04:21 PM"
+      "lastFetched": "17 Dec 2026, 10:38 PM"
     },
     {
       "slug": "appl-containers",
@@ -187,7 +79,7 @@
         }
       ],
       "score": 1,
-      "lastFetched": "17 Dec 2026, 04:21 PM"
+      "lastFetched": "17 Dec 2026, 10:38 PM"
     },
     {
       "slug": "carlsberg-india",
@@ -214,7 +106,7 @@
         }
       ],
       "score": 1,
-      "lastFetched": "17 Dec 2026, 04:21 PM"
+      "lastFetched": "17 Dec 2026, 10:38 PM"
     },
     {
       "slug": "harit-industries",
@@ -241,7 +133,7 @@
         }
       ],
       "score": 1,
-      "lastFetched": "17 Dec 2026, 04:21 PM"
+      "lastFetched": "17 Dec 2026, 10:38 PM"
     },
     {
       "slug": "hotel-polo-towers",
@@ -268,7 +160,7 @@
         }
       ],
       "score": 1,
-      "lastFetched": "17 Dec 2026, 04:21 PM"
+      "lastFetched": "17 Dec 2026, 10:38 PM"
     },
     {
       "slug": "ujin-pharma",
@@ -295,9 +187,9 @@
         }
       ],
       "score": 1,
-      "lastFetched": "17 Dec 2026, 04:21 PM"
+      "lastFetched": "17 Dec 2026, 10:38 PM"
     }
   ],
-  "lastUpdated": "17 Dec 2026, 04:21 PM",
+  "lastUpdated": "17 Dec 2026, 10:38 PM",
   "scrapeWarnings": []
 }
