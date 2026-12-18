@@ -1,60 +1,6 @@
 {
   "upcoming": [
     {
-      "slug": "sillverton-industries",
-      "name": "Sillverton Industries",
-      "symbol": "",
-      "sector": "Pending Entry (Mainboard IPO)",
-      "category": "Mainboard IPO",
-      "status": "Open",
-      "openDate": "16 December 2026",
-      "closeDate": "18 December 2026",
-      "issuePrice": 72.0,
-      "lotSize": 208,
-      "minAmount": 14976,
-      "issueSize": "TBA",
-      "historicalGain": "Data pending",
-      "summary": "Awaiting fundamental RHP data entry.",
-      "verdict": "Data will be updated soon",
-      "verdictCls": "verdict-caution",
-      "checks": [
-        {
-          "icon": "ℹ",
-          "cls": "check-warn",
-          "text": "Fundamental metrics pending"
-        }
-      ],
-      "score": 1,
-      "lastFetched": "18 Dec 2026, 03:55 PM"
-    },
-    {
-      "slug": "svatantra-microfin",
-      "name": "Svatantra Microfin",
-      "symbol": "",
-      "sector": "Pending Entry (Mainboard IPO)",
-      "category": "Mainboard IPO",
-      "status": "Open",
-      "openDate": "16 December 2026",
-      "closeDate": "18 December 2026",
-      "issuePrice": 110.0,
-      "lotSize": 136,
-      "minAmount": 14960,
-      "issueSize": "TBA",
-      "historicalGain": "Data pending",
-      "summary": "Awaiting fundamental RHP data entry.",
-      "verdict": "Data will be updated soon",
-      "verdictCls": "verdict-caution",
-      "checks": [
-        {
-          "icon": "ℹ",
-          "cls": "check-warn",
-          "text": "Fundamental metrics pending"
-        }
-      ],
-      "score": 1,
-      "lastFetched": "18 Dec 2026, 03:55 PM"
-    },
-    {
       "slug": "appl-containers",
       "name": "APPL Containers",
       "symbol": "",
@@ -79,7 +25,7 @@
         }
       ],
       "score": 1,
-      "lastFetched": "18 Dec 2026, 03:55 PM"
+      "lastFetched": "18 Dec 2026, 09:57 PM"
     },
     {
       "slug": "carlsberg-india",
@@ -106,7 +52,7 @@
         }
       ],
       "score": 1,
-      "lastFetched": "18 Dec 2026, 03:55 PM"
+      "lastFetched": "18 Dec 2026, 09:57 PM"
     },
     {
       "slug": "harit-industries",
@@ -133,7 +79,7 @@
         }
       ],
       "score": 1,
-      "lastFetched": "18 Dec 2026, 03:55 PM"
+      "lastFetched": "18 Dec 2026, 09:57 PM"
     },
     {
       "slug": "hotel-polo-towers",
@@ -160,7 +106,7 @@
         }
       ],
       "score": 1,
-      "lastFetched": "18 Dec 2026, 03:55 PM"
+      "lastFetched": "18 Dec 2026, 09:57 PM"
     },
     {
       "slug": "ujin-pharma",
@@ -187,7 +133,7 @@
         }
       ],
       "score": 1,
-      "lastFetched": "18 Dec 2026, 03:55 PM"
+      "lastFetched": "18 Dec 2026, 09:57 PM"
     },
     {
       "slug": "anjali-labtech",
@@ -214,7 +160,7 @@
         }
       ],
       "score": 1,
-      "lastFetched": "18 Dec 2026, 03:55 PM"
+      "lastFetched": "18 Dec 2026, 09:57 PM"
     },
     {
       "slug": "apar-advertisers",
@@ -241,9 +187,9 @@
         }
       ],
       "score": 1,
-      "lastFetched": "18 Dec 2026, 03:55 PM"
+      "lastFetched": "18 Dec 2026, 09:57 PM"
     }
   ],
-  "lastUpdated": "18 Dec 2026, 03:55 PM",
+  "lastUpdated": "18 Dec 2026, 09:57 PM",
   "scrapeWarnings": []
 }
