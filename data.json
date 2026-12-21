@@ -1,141 +1,6 @@
 {
   "upcoming": [
     {
-      "slug": "appl-containers",
-      "name": "APPL Containers",
-      "symbol": "",
-      "sector": "Pending Entry (Mainboard IPO)",
-      "category": "Mainboard IPO",
-      "status": "Open",
-      "openDate": "17 December 2026",
-      "closeDate": "21 December 2026",
-      "issuePrice": 819.0,
-      "lotSize": 18,
-      "minAmount": 14742,
-      "issueSize": "TBA",
-      "historicalGain": "Data pending",
-      "summary": "Awaiting fundamental RHP data entry.",
-      "verdict": "Data will be updated soon",
-      "verdictCls": "verdict-caution",
-      "checks": [
-        {
-          "icon": "ℹ",
-          "cls": "check-warn",
-          "text": "Fundamental metrics pending"
-        }
-      ],
-      "score": 1,
-      "lastFetched": "18 Dec 2026, 09:57 PM"
-    },
-    {
-      "slug": "carlsberg-india",
-      "name": "Carlsberg India",
-      "symbol": "",
-      "sector": "Pending Entry (Mainboard IPO)",
-      "category": "Mainboard IPO",
-      "status": "Open",
-      "openDate": "17 December 2026",
-      "closeDate": "21 December 2026",
-      "issuePrice": 425.0,
-      "lotSize": 35,
-      "minAmount": 14875,
-      "issueSize": "TBA",
-      "historicalGain": "Data pending",
-      "summary": "Awaiting fundamental RHP data entry.",
-      "verdict": "Data will be updated soon",
-      "verdictCls": "verdict-caution",
-      "checks": [
-        {
-          "icon": "ℹ",
-          "cls": "check-warn",
-          "text": "Fundamental metrics pending"
-        }
-      ],
-      "score": 1,
-      "lastFetched": "18 Dec 2026, 09:57 PM"
-    },
-    {
-      "slug": "harit-industries",
-      "name": "Harit Industries",
-      "symbol": "",
-      "sector": "Pending Entry (Mainboard IPO)",
-      "category": "Mainboard IPO",
-      "status": "Open",
-      "openDate": "17 December 2026",
-      "closeDate": "21 December 2026",
-      "issuePrice": 120.0,
-      "lotSize": 1200,
-      "minAmount": 144000,
-      "issueSize": "TBA",
-      "historicalGain": "Data pending",
-      "summary": "Awaiting fundamental RHP data entry.",
-      "verdict": "Data will be updated soon",
-      "verdictCls": "verdict-caution",
-      "checks": [
-        {
-          "icon": "ℹ",
-          "cls": "check-warn",
-          "text": "Fundamental metrics pending"
-        }
-      ],
-      "score": 1,
-      "lastFetched": "18 Dec 2026, 09:57 PM"
-    },
-    {
-      "slug": "hotel-polo-towers",
-      "name": "Hotel Polo Towers",
-      "symbol": "",
-      "sector": "Pending Entry (Mainboard IPO)",
-      "category": "Mainboard IPO",
-      "status": "Open",
-      "openDate": "17 December 2026",
-      "closeDate": "21 December 2026",
-      "issuePrice": 268.0,
-      "lotSize": 55,
-      "minAmount": 14740,
-      "issueSize": "TBA",
-      "historicalGain": "Data pending",
-      "summary": "Awaiting fundamental RHP data entry.",
-      "verdict": "Data will be updated soon",
-      "verdictCls": "verdict-caution",
-      "checks": [
-        {
-          "icon": "ℹ",
-          "cls": "check-warn",
-          "text": "Fundamental metrics pending"
-        }
-      ],
-      "score": 1,
-      "lastFetched": "18 Dec 2026, 09:57 PM"
-    },
-    {
-      "slug": "ujin-pharma",
-      "name": "Ujin Pharma",
-      "symbol": "",
-      "sector": "Pending Entry (Mainboard IPO)",
-      "category": "Mainboard IPO",
-      "status": "Open",
-      "openDate": "17 December 2026",
-      "closeDate": "21 December 2026",
-      "issuePrice": 153.0,
-      "lotSize": 90,
-      "minAmount": 13770,
-      "issueSize": "TBA",
-      "historicalGain": "Data pending",
-      "summary": "Awaiting fundamental RHP data entry.",
-      "verdict": "Data will be updated soon",
-      "verdictCls": "verdict-caution",
-      "checks": [
-        {
-          "icon": "ℹ",
-          "cls": "check-warn",
-          "text": "Fundamental metrics pending"
-        }
-      ],
-      "score": 1,
-      "lastFetched": "18 Dec 2026, 09:57 PM"
-    },
-    {
       "slug": "anjali-labtech",
       "name": "Anjali Labtech",
       "symbol": "",
@@ -160,7 +25,7 @@
         }
       ],
       "score": 1,
-      "lastFetched": "18 Dec 2026, 09:57 PM"
+      "lastFetched": "21 Dec 2026, 05:07 PM"
     },
     {
       "slug": "apar-advertisers",
@@ -187,9 +52,63 @@
         }
       ],
       "score": 1,
-      "lastFetched": "18 Dec 2026, 09:57 PM"
+      "lastFetched": "21 Dec 2026, 05:07 PM"
+    },
+    {
+      "slug": "ecofuel-systems-india",
+      "name": "Ecofuel Systems India",
+      "symbol": "",
+      "sector": "Pending Entry (Mainboard IPO)",
+      "category": "Mainboard IPO",
+      "status": "Open",
+      "openDate": "21 December 2026",
+      "closeDate": "23 December 2026",
+      "issuePrice": 108.0,
+      "lotSize": 1200,
+      "minAmount": 129600,
+      "issueSize": "TBA",
+      "historicalGain": "Data pending",
+      "summary": "Awaiting fundamental RHP data entry.",
+      "verdict": "Data will be updated soon",
+      "verdictCls": "verdict-caution",
+      "checks": [
+        {
+          "icon": "ℹ",
+          "cls": "check-warn",
+          "text": "Fundamental metrics pending"
+        }
+      ],
+      "score": 1,
+      "lastFetched": "21 Dec 2026, 05:07 PM"
+    },
+    {
+      "slug": "neptune-holidays",
+      "name": "Neptune Holidays",
+      "symbol": "",
+      "sector": "Pending Entry (Mainboard IPO)",
+      "category": "Mainboard IPO",
+      "status": "Open",
+      "openDate": "21 December 2026",
+      "closeDate": "23 December 2026",
+      "issuePrice": 72.0,
+      "lotSize": 1600,
+      "minAmount": 115200,
+      "issueSize": "TBA",
+      "historicalGain": "Data pending",
+      "summary": "Awaiting fundamental RHP data entry.",
+      "verdict": "Data will be updated soon",
+      "verdictCls": "verdict-caution",
+      "checks": [
+        {
+          "icon": "ℹ",
+          "cls": "check-warn",
+          "text": "Fundamental metrics pending"
+        }
+      ],
+      "score": 1,
+      "lastFetched": "21 Dec 2026, 05:07 PM"
     }
   ],
-  "lastUpdated": "18 Dec 2026, 09:57 PM",
+  "lastUpdated": "21 Dec 2026, 05:07 PM",
   "scrapeWarnings": []
 }
