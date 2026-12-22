@@ -1,60 +1,6 @@
 {
   "upcoming": [
     {
-      "slug": "anjali-labtech",
-      "name": "Anjali Labtech",
-      "symbol": "",
-      "sector": "Pending Entry (Mainboard IPO)",
-      "category": "Mainboard IPO",
-      "status": "Open",
-      "openDate": "18 December 2026",
-      "closeDate": "22 December 2026",
-      "issuePrice": 539.0,
-      "lotSize": 27,
-      "minAmount": 14553,
-      "issueSize": "TBA",
-      "historicalGain": "Data pending",
-      "summary": "Awaiting fundamental RHP data entry.",
-      "verdict": "Data will be updated soon",
-      "verdictCls": "verdict-caution",
-      "checks": [
-        {
-          "icon": "ℹ",
-          "cls": "check-warn",
-          "text": "Fundamental metrics pending"
-        }
-      ],
-      "score": 1,
-      "lastFetched": "22 Dec 2026, 04:41 PM"
-    },
-    {
-      "slug": "apar-advertisers",
-      "name": "Apar Advertisers",
-      "symbol": "",
-      "sector": "Pending Entry (Mainboard IPO)",
-      "category": "Mainboard IPO",
-      "status": "Open",
-      "openDate": "18 December 2026",
-      "closeDate": "22 December 2026",
-      "issuePrice": 75.0,
-      "lotSize": 1600,
-      "minAmount": 120000,
-      "issueSize": "TBA",
-      "historicalGain": "Data pending",
-      "summary": "Awaiting fundamental RHP data entry.",
-      "verdict": "Data will be updated soon",
-      "verdictCls": "verdict-caution",
-      "checks": [
-        {
-          "icon": "ℹ",
-          "cls": "check-warn",
-          "text": "Fundamental metrics pending"
-        }
-      ],
-      "score": 1,
-      "lastFetched": "22 Dec 2026, 04:41 PM"
-    },
-    {
       "slug": "ecofuel-systems-india",
       "name": "Ecofuel Systems India",
       "symbol": "",
@@ -79,7 +25,7 @@
         }
       ],
       "score": 1,
-      "lastFetched": "22 Dec 2026, 04:41 PM"
+      "lastFetched": "22 Dec 2026, 11:39 PM"
     },
     {
       "slug": "neptune-holidays",
@@ -106,7 +52,7 @@
         }
       ],
       "score": 1,
-      "lastFetched": "22 Dec 2026, 04:41 PM"
+      "lastFetched": "22 Dec 2026, 11:39 PM"
     },
     {
       "slug": "krishna-buildspace",
@@ -133,7 +79,7 @@
         }
       ],
       "score": 1,
-      "lastFetched": "22 Dec 2026, 04:41 PM"
+      "lastFetched": "22 Dec 2026, 11:39 PM"
     },
     {
       "slug": "maharaja-polyfab",
@@ -160,7 +106,7 @@
         }
       ],
       "score": 1,
-      "lastFetched": "22 Dec 2026, 04:41 PM"
+      "lastFetched": "22 Dec 2026, 11:39 PM"
     },
     {
       "slug": "sagar-defence-engineering",
@@ -187,7 +133,7 @@
         }
       ],
       "score": 1,
-      "lastFetched": "22 Dec 2026, 04:41 PM"
+      "lastFetched": "22 Dec 2026, 11:39 PM"
     },
     {
       "slug": "supreet-chemicals",
@@ -214,9 +160,9 @@
         }
       ],
       "score": 1,
-      "lastFetched": "22 Dec 2026, 04:41 PM"
+      "lastFetched": "22 Dec 2026, 11:39 PM"
     }
   ],
-  "lastUpdated": "22 Dec 2026, 04:41 PM",
+  "lastUpdated": "22 Dec 2026, 11:39 PM",
   "scrapeWarnings": []
 }
