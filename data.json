@@ -1,60 +1,6 @@
 {
   "upcoming": [
     {
-      "slug": "ecofuel-systems-india",
-      "name": "Ecofuel Systems India",
-      "symbol": "",
-      "sector": "Pending Entry (Mainboard IPO)",
-      "category": "Mainboard IPO",
-      "status": "Open",
-      "openDate": "21 December 2026",
-      "closeDate": "23 December 2026",
-      "issuePrice": 108.0,
-      "lotSize": 1200,
-      "minAmount": 129600,
-      "issueSize": "TBA",
-      "historicalGain": "Data pending",
-      "summary": "Awaiting fundamental RHP data entry.",
-      "verdict": "Data will be updated soon",
-      "verdictCls": "verdict-caution",
-      "checks": [
-        {
-          "icon": "ℹ",
-          "cls": "check-warn",
-          "text": "Fundamental metrics pending"
-        }
-      ],
-      "score": 1,
-      "lastFetched": "23 Dec 2026, 04:46 PM"
-    },
-    {
-      "slug": "neptune-holidays",
-      "name": "Neptune Holidays",
-      "symbol": "",
-      "sector": "Pending Entry (Mainboard IPO)",
-      "category": "Mainboard IPO",
-      "status": "Open",
-      "openDate": "21 December 2026",
-      "closeDate": "23 December 2026",
-      "issuePrice": 72.0,
-      "lotSize": 1600,
-      "minAmount": 115200,
-      "issueSize": "TBA",
-      "historicalGain": "Data pending",
-      "summary": "Awaiting fundamental RHP data entry.",
-      "verdict": "Data will be updated soon",
-      "verdictCls": "verdict-caution",
-      "checks": [
-        {
-          "icon": "ℹ",
-          "cls": "check-warn",
-          "text": "Fundamental metrics pending"
-        }
-      ],
-      "score": 1,
-      "lastFetched": "23 Dec 2026, 04:46 PM"
-    },
-    {
       "slug": "krishna-buildspace",
       "name": "Krishna Buildspace",
       "symbol": "",
@@ -79,7 +25,7 @@
         }
       ],
       "score": 1,
-      "lastFetched": "23 Dec 2026, 04:46 PM"
+      "lastFetched": "23 Dec 2026, 11:36 PM"
     },
     {
       "slug": "maharaja-polyfab",
@@ -106,7 +52,7 @@
         }
       ],
       "score": 1,
-      "lastFetched": "23 Dec 2026, 04:46 PM"
+      "lastFetched": "23 Dec 2026, 11:36 PM"
     },
     {
       "slug": "sagar-defence-engineering",
@@ -133,7 +79,7 @@
         }
       ],
       "score": 1,
-      "lastFetched": "23 Dec 2026, 04:46 PM"
+      "lastFetched": "23 Dec 2026, 11:36 PM"
     },
     {
       "slug": "supreet-chemicals",
@@ -160,9 +106,9 @@
         }
       ],
       "score": 1,
-      "lastFetched": "23 Dec 2026, 04:46 PM"
+      "lastFetched": "23 Dec 2026, 11:36 PM"
     }
   ],
-  "lastUpdated": "23 Dec 2026, 04:46 PM",
+  "lastUpdated": "23 Dec 2026, 11:36 PM",
   "scrapeWarnings": []
 }
