@@ -1,5 +1,141 @@
 {
-  "upcoming": [],
-  "lastUpdated": "25 Dec 2026, 11:23 PM",
+  "upcoming": [
+    {
+      "slug": "conceptia-technologies",
+      "name": "Conceptia Technologies",
+      "symbol": "",
+      "sector": "Pending Entry (Mainboard IPO)",
+      "category": "Mainboard IPO",
+      "status": "Open",
+      "openDate": "28 December 2026",
+      "closeDate": "30 December 2026",
+      "issuePrice": 81.0,
+      "lotSize": 1600,
+      "minAmount": 129600,
+      "issueSize": "TBA",
+      "historicalGain": "Data pending",
+      "summary": "Awaiting fundamental RHP data entry.",
+      "verdict": "Data will be updated soon",
+      "verdictCls": "verdict-caution",
+      "checks": [
+        {
+          "icon": "ℹ",
+          "cls": "check-warn",
+          "text": "Fundamental metrics pending"
+        }
+      ],
+      "score": 1,
+      "lastFetched": "28 Dec 2026, 06:23 PM"
+    },
+    {
+      "slug": "oswal-cables",
+      "name": "OSWAL CABLES",
+      "symbol": "",
+      "sector": "Pending Entry (Mainboard IPO)",
+      "category": "Mainboard IPO",
+      "status": "Open",
+      "openDate": "28 December 2026",
+      "closeDate": "30 December 2026",
+      "issuePrice": 106.0,
+      "lotSize": 141,
+      "minAmount": 14946,
+      "issueSize": "TBA",
+      "historicalGain": "Data pending",
+      "summary": "Awaiting fundamental RHP data entry.",
+      "verdict": "Data will be updated soon",
+      "verdictCls": "verdict-caution",
+      "checks": [
+        {
+          "icon": "ℹ",
+          "cls": "check-warn",
+          "text": "Fundamental metrics pending"
+        }
+      ],
+      "score": 1,
+      "lastFetched": "28 Dec 2026, 06:23 PM"
+    },
+    {
+      "slug": "shriram-food-industry",
+      "name": "Shriram Food Industry",
+      "symbol": "",
+      "sector": "Pending Entry (Mainboard IPO)",
+      "category": "Mainboard IPO",
+      "status": "Open",
+      "openDate": "28 December 2026",
+      "closeDate": "30 December 2026",
+      "issuePrice": 57.0,
+      "lotSize": 260,
+      "minAmount": 14820,
+      "issueSize": "TBA",
+      "historicalGain": "Data pending",
+      "summary": "Awaiting fundamental RHP data entry.",
+      "verdict": "Data will be updated soon",
+      "verdictCls": "verdict-caution",
+      "checks": [
+        {
+          "icon": "ℹ",
+          "cls": "check-warn",
+          "text": "Fundamental metrics pending"
+        }
+      ],
+      "score": 1,
+      "lastFetched": "28 Dec 2026, 06:23 PM"
+    },
+    {
+      "slug": "transline-technologies",
+      "name": "Transline Technologies",
+      "symbol": "",
+      "sector": "Pending Entry (Mainboard IPO)",
+      "category": "Mainboard IPO",
+      "status": "Open",
+      "openDate": "28 December 2026",
+      "closeDate": "30 December 2026",
+      "issuePrice": 265.0,
+      "lotSize": 56,
+      "minAmount": 14840,
+      "issueSize": "TBA",
+      "historicalGain": "Data pending",
+      "summary": "Awaiting fundamental RHP data entry.",
+      "verdict": "Data will be updated soon",
+      "verdictCls": "verdict-caution",
+      "checks": [
+        {
+          "icon": "ℹ",
+          "cls": "check-warn",
+          "text": "Fundamental metrics pending"
+        }
+      ],
+      "score": 1,
+      "lastFetched": "28 Dec 2026, 06:23 PM"
+    },
+    {
+      "slug": "utazzo-services",
+      "name": "Utazzo Services",
+      "symbol": "",
+      "sector": "Pending Entry (Mainboard IPO)",
+      "category": "Mainboard IPO",
+      "status": "Open",
+      "openDate": "28 December 2026",
+      "closeDate": "30 December 2026",
+      "issuePrice": 63.0,
+      "lotSize": 2000,
+      "minAmount": 126000,
+      "issueSize": "TBA",
+      "historicalGain": "Data pending",
+      "summary": "Awaiting fundamental RHP data entry.",
+      "verdict": "Data will be updated soon",
+      "verdictCls": "verdict-caution",
+      "checks": [
+        {
+          "icon": "ℹ",
+          "cls": "check-warn",
+          "text": "Fundamental metrics pending"
+        }
+      ],
+      "score": 1,
+      "lastFetched": "28 Dec 2026, 06:23 PM"
+    }
+  ],
+  "lastUpdated": "28 Dec 2026, 06:23 PM",
   "scrapeWarnings": []
 }
